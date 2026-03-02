@@ -1,0 +1,67 @@
+[debug] [2026-03-01T23:45:15.933Z] ----------------------------------------------------------------------
+[debug] [2026-03-01T23:45:15.936Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\theha\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-03-01T23:45:15.936Z] CLI Version:   15.8.0
+[debug] [2026-03-01T23:45:15.936Z] Platform:      win32
+[debug] [2026-03-01T23:45:15.936Z] Node Version:  v24.14.0
+[debug] [2026-03-01T23:45:15.937Z] Time:          Sun Mar 01 2026 17:45:15 GMT-0600 (hora estándar central)
+[debug] [2026-03-01T23:45:15.937Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Gravel\ProyectoU1
+
+Before we get started, keep in mind:
+
+  * You are currently outside your home directory
+  * You are initializing within an existing Firebase project directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-03-01T23:47:33.615Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-01T23:47:33.616Z] > authorizing via signed-in user (kathvega05@gmail.com)
+[debug] [2026-03-01T23:47:33.617Z] Checked if tokens are valid: true, expires at: 1772412239454
+[debug] [2026-03-01T23:47:33.618Z] Checked if tokens are valid: true, expires at: 1772412239454
+[debug] [2026-03-01T23:47:33.619Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2026-03-01T23:47:34.622Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-03-01T23:47:34.622Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] 
+=== Hosting Setup
+[debug] [2026-03-01T23:47:38.083Z] Checked if tokens are valid: true, expires at: 1772412239454
+[debug] [2026-03-01T23:47:38.083Z] Checked if tokens are valid: true, expires at: 1772412239454
+[debug] [2026-03-01T23:47:38.084Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/kitty-tasks-89b78 [none]
+[debug] [2026-03-01T23:47:38.570Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/kitty-tasks-89b78 200
+[debug] [2026-03-01T23:47:38.571Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/kitty-tasks-89b78 {"projectId":"kitty-tasks-89b78","projectNumber":"5798882182","displayName":"kitty tasks","name":"projects/kitty-tasks-89b78","resources":{"hostingSite":"kitty-tasks-89b78"},"state":"ACTIVE","etag":"1_87072e0d-c69e-4763-b4da-f70bbc6f9f48"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[info] 
+[info] i  Detected a .git folder at C:\Gravel 
+[info] i  Authorizing with GitHub to upload your service account to a GitHub repository's secrets store. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://github.com/login/oauth/authorize?client_id=89cf50f02ac6aaed3484&state=846344922&redirect_uri=http%3A%2F%2Flocalhost%3A9005&scope=read%3Auser%20repo%20public_repo
+[info] 
+[info] Waiting for authentication...
+[debug] [2026-03-02T00:05:38.569Z] >>> [apiv2][query] POST https://github.com/login/oauth/access_token [none]
+[debug] [2026-03-02T00:05:38.569Z] >>> [apiv2][body] POST https://github.com/login/oauth/access_token [stream]
+[debug] [2026-03-02T00:05:40.438Z] <<< [apiv2][status] POST https://github.com/login/oauth/access_token 200
+[debug] [2026-03-02T00:05:40.438Z] <<< [apiv2][body] POST https://github.com/login/oauth/access_token {"access_token":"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","token_type":"bearer","scope":"read:user,repo"}
+[debug] [2026-03-02T00:05:40.443Z] >>> [apiv2][query] GET https://api.github.com/user [none]
+[debug] [2026-03-02T00:05:41.035Z] <<< [apiv2][status] GET https://api.github.com/user 200
+[debug] [2026-03-02T00:05:41.036Z] <<< [apiv2][body] GET https://api.github.com/user {"login":"Kath-V05","id":260575361,"node_id":"U_kgDOD4gQgQ","avatar_url":"https://avatars.githubusercontent.com/u/260575361?v=4","gravatar_id":"","url":"https://api.github.com/users/Kath-V05","html_url":"https://github.com/Kath-V05","followers_url":"https://api.github.com/users/Kath-V05/followers","following_url":"https://api.github.com/users/Kath-V05/following{/other_user}","gists_url":"https://api.github.com/users/Kath-V05/gists{/gist_id}","starred_url":"https://api.github.com/users/Kath-V05/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/Kath-V05/subscriptions","organizations_url":"https://api.github.com/users/Kath-V05/orgs","repos_url":"https://api.github.com/users/Kath-V05/repos","events_url":"https://api.github.com/users/Kath-V05/events{/privacy}","received_events_url":"https://api.github.com/users/Kath-V05/received_events","type":"User","user_view_type":"private","site_admin":false,"name":"Kat","company":null,"blog":"","location":null,"email":null,"hireable":null,"bio":null,"twitter_username":null,"notification_email":null,"public_repos":3,"public_gists":0,"followers":0,"following":0,"created_at":"2026-02-10T04:20:50Z","updated_at":"2026-02-12T04:53:37Z","private_gists":0,"total_private_repos":2,"owned_private_repos":2,"disk_usage":6172,"collaborators":0,"two_factor_authentication":false,"plan":{"name":"free","space":976562499,"collaborators":0,"private_repos":10000}}
+[info] 
+[info] +  Success! Logged into GitHub as Kath-V05 
+[info] 
